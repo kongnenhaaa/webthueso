@@ -1,0 +1,57 @@
+# Ignore everything unless it is source code or an explicitly shared project file.
+*
+!*/
+
+# Application, integration, scripts and test sources.
+!*.js
+!*.mjs
+!*.cjs
+!*.html
+!*.css
+!*.svg
+!*.cs
+!*.csproj
+!*.ps1
+!*.bat
+
+# Files required to install, configure and understand this project.
+!/.gitignore
+!/.gitattributes
+!/.env.example
+!/package.json
+!/package-lock.json
+!/README.md
+
+# Always exclude dependencies, generated code, runtime data and local tooling,
+# including source-like files inside these directories.
+node_modules/
+data/
+artifacts/
+bin/
+obj/
+dist/
+build/
+coverage/
+test-results/
+playwright-report/
+tmp/
+temp/
+.cache/
+.codex-*/
+.vs/
+.idea/
+.vscode/
+.vercel/
+.firebase/
+
+# Real environment files and credentials must never be committed.
+.env
+.env.*
+!/.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.bak
+*.tmp

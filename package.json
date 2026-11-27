@@ -1,0 +1,24 @@
+{
+  "name": "webthueso",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "demo": "node server.mjs --demo",
+    "test": "node --test test/*.test.js",
+    "test:gsm": "node scripts/test-gsm.mjs",
+    "check": "node --check server.mjs && node --check lib/auth.js && node --check public/app.js"
+  },
+  "dependencies": {
+    "exceljs": "4.4.0",
+    "firebase-admin": "14.5.1"
+  },
+  "overrides": {
+    "exceljs": { "uuid": "11.1.1" }
+  }
+}
